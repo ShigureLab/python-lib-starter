@@ -33,8 +33,8 @@ moelib = "moelib.__main__:main"
 
 [dependency-groups]
 dev = [
-  "ty>=0.0.112",
-  "ruff>=0.17.6",
+  "ty>=0.0.115",
+  "ruff>=0.17.7",
   "pytest>=9.2.0",
   "pytest-rerunfailures>=16.7",
 ]
